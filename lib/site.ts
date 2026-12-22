@@ -1,7 +1,8 @@
 /** Everything that changes between now and launch lives here. */
 export const site = {
   name: "BornMate",
-  url: "https://bornmateapp.com",
+  /** The bare domain redirects here, so links and previews should use www. */
+  url: "https://www.bornmateapp.com",
   tagline: "Connected For Life",
   description:
     "BornMate finds your birthday twins around the world. Connect, chat, call, send gifts and celebrate together.",
