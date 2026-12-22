@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { MotionProvider } from "@/components/motion";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -24,9 +25,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${inter.variable} ${jakarta.variable}`}>
       <body>
         <a href="#main" className="skip">Skip to content</a>
-        <Header />
-        {children}
-        <Footer />
+        {/* Without JavaScript nothing animates in, so show everything straight away. */}
+        <noscript><style>{"[data-motion]{opacity:1!important;transform:none!important}"}</style></noscript>
+        <MotionProvider>
+          <Header />
+          {children}
+          <Footer />
+        </MotionProvider>
       </body>
     </html>
   );

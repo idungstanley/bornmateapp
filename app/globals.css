@@ -26,6 +26,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; text-wrap: balance; 
 
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 24px; border-radius: 999px; font-weight: 600; font-size: 15px; white-space: nowrap; }
 .btn-primary { background: var(--gradient); color: var(--n0); }
+.btn, .store { transition: transform .15s, filter .15s, background .15s; }
+a.btn:active, a.store:active { transform: scale(.97); }
 .btn-primary:hover { filter: brightness(1.07); }
 
 /* Header */
@@ -52,10 +54,11 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; text-wrap: balance; 
 .store small { display: block; font-size: 12px; line-height: 15px; font-weight: 500; color: var(--n600); }
 a.store:hover { background: var(--red50); }
 .phones { position: relative; height: 640px; }
-.phone { position: absolute; width: 262px; border-radius: 34px; box-shadow: 0 30px 60px rgba(74,6,8,.38); }
-.phone-1 { left: 2%; top: 60px; transform: rotate(6deg); }
+.phone { position: absolute; width: 262px; }
+.phone img { width: 100%; border-radius: 34px; box-shadow: 0 30px 60px rgba(74,6,8,.38); }
+.phone-1 { left: 2%; top: 60px; }
 .phone-2 { left: 38%; top: 16px; z-index: 2; }
-.phone-3 { left: 74%; top: 60px; transform: rotate(-6deg); z-index: 1; }
+.phone-3 { left: 74%; top: 60px; z-index: 1; }
 
 /* Sections */
 .section { padding-top: 104px; }
@@ -175,7 +178,8 @@ a.card:hover { border-color: var(--red200); background: var(--n25); }
   .stores { gap: 10px; }
   .store { gap: 9px; padding: 8px 14px 8px 12px; font-size: 16px; }
   .phones { height: 400px; }
-  .phone { width: 200px; border-radius: 26px; }
+  .phone { width: 200px; }
+  .phone img { border-radius: 26px; }
   .phone-1 { left: -70px; }
   .phone-2 { margin-left: -100px; }
   .phone-3 { right: -70px; }
