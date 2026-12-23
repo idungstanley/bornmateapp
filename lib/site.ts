@@ -21,7 +21,7 @@ export const site = {
   businessUrl: "",
 
   /** Date the legal pages last changed. */
-  legalUpdated: "22 December 2026",
+  legalUpdated: "23 December 2026",
 } as const;
 
 export const mailto = (subject: string, body = "") =>

@@ -12,7 +12,6 @@ const COLLECT = [
   ["Messages and groups", "Messages, photos, wishes, group posts, and who you connect with", "You and people you talk to"],
   ["Calls", "Who called whom, when, for how long and call quality. We don’t record or store the sound or video", "Your use of the app"],
   ["Purchases", "What you bought, when, the amount and a receipt number. We never see your full card number", "Apple, Google or Paystack"],
-  ["Gift withdrawals", "Bank name, account number and account name", "You and Paystack"],
   ["Marketplace orders", "What you ordered, the date, delivery details and your reviews", "You"],
   ["Reports and support", "Reports you make or that are made about you, and what you send to support", "You and other people"],
   ["Device and usage", "Device model, system version, app version, IP address, crash reports, notification token and actions in the app", "Your phone"],
@@ -21,7 +20,7 @@ const COLLECT = [
 
 const USES = [
   ["Create your account, find your birthday matches, and deliver messages, calls, groups and gifts", "To provide the service you asked for (contract)"],
-  ["Take payments, pay out gift balances and handle orders", "Contract, and legal duties on financial records"],
+  ["Take payments, handle orders and pay businesses", "Contract, and legal duties on financial records"],
   ["Check people are 18 or over, review reports, detect scams and remove harmful content", "Our legitimate interest in keeping people safe, and legal duties"],
   ["Fix faults and understand which features are used", "Our legitimate interest in running a working app"],
   ["Choose which business promotions to show, using your birthday month, age range and city", "Our legitimate interest in funding the free app. Premium has no ads"],
@@ -32,7 +31,7 @@ const SHARE = [
   ["Google (Firebase)", "Signing you in and delivering notifications"],
   ["Apple and Google app stores", "In-app purchases and subscriptions"],
   ["RevenueCat", "Confirming in-app purchases and subscription status"],
-  ["Paystack", "Marketplace payments, bank account checks and withdrawals"],
+  ["Paystack", "Marketplace payments, refunds and paying businesses"],
   ["LiveKit", "Connecting voice and video calls"],
   ["Hosting and message providers", "Storing our data and sending sign-in codes by SMS or WhatsApp"],
 ];

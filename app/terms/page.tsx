@@ -43,14 +43,12 @@ export default function Terms() {
       </ul>
       <p>Apple and Google handle refunds for purchases made through their stores, under their own rules.</p>
 
-      <h2>7. Gifts and your gift balance</h2>
+      <h2>7. Gifts</h2>
       <ul>
         <li>Gifts are digital items you buy in the app and send to a connected mate. Once sent, a gift can’t be taken back</li>
-        <li>When you receive a gift, we keep 20% of its value and add the rest to your gift balance</li>
-        <li>You can withdraw $10 or more where withdrawals are available. The bank account must be in your own name</li>
-        <li>Your gift balance isn’t a bank account, earns no interest and can’t be passed to another member</li>
-        <li>We can hold or cancel a withdrawal while we check for fraud, a refunded purchase or a broken rule</li>
-        <li>Withdraw your balance before deleting your account. A balance left behind is lost</li>
+        <li>A gift is a keepsake. It has no cash value, and can’t be withdrawn, sold, exchanged or passed on</li>
+        <li>Gifts you receive stay in your chat and on your profile for as long as you have an account</li>
+        <li>If Apple or Google refunds the person who bought a gift, we may remove it</li>
       </ul>
 
       <h2>8. Celebrate marketplace</h2>

@@ -13,10 +13,10 @@ const TOPICS: { id: string; title: string; faqs: [string, ReactNode][] }[] = [
     ["Can I change my date of birth?", <>No. Your birthday decides your matches, so it’s locked after sign-up. If it’s wrong, email <Email /> and we’ll help you correct it.</>],
     ["How do I delete my account?", <>In the app, go to Settings, then Delete account. The <Link href="/delete-account">account deletion page</Link> explains what is removed and how to ask us if you can’t sign in.</>],
   ] },
-  { id: "gifts", title: "Gifts and withdrawals", faqs: [
+  { id: "gifts", title: "Gifts", faqs: [
     ["How do I send a gift?", "Open a chat with a connected mate, tap the gift icon and pick one. You pay through the App Store or Google Play and the gift appears in the chat."],
-    ["What does BornMate keep?", "20% of the value of each gift you receive. The rest goes to your gift balance."],
-    ["How do I withdraw my gift balance?", "Go to your gift wallet and tap Withdraw. The minimum is $10. Withdrawals are paid to a Nigerian bank account, usually within 24 hours."],
+    ["Where do my gifts go?", "They stay in the chat, and on your profile for others to see."],
+    ["Can I turn a gift into cash?", "No. Gifts are keepsakes and have no cash value."],
     ["Can I get a refund for a gift?", "Purchases made through the App Store or Google Play are refunded by Apple or Google under their own rules. Ask them first, using the receipt they emailed you."],
   ] },
   { id: "calls", title: "Calls", faqs: [
