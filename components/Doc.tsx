@@ -21,14 +21,14 @@ export function Email() {
   return <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a>;
 }
 
-/** Company details, printed only when they have been filled in in lib/site.ts. */
+/** Company details from lib/site.ts. Any that are blank are left out. */
 export function CompanyDetails() {
   return (
     <address>
       <strong>{site.company}</strong>
-      {site.registrationNumber ? <><br />Company number: {site.registrationNumber}</> : null}
+      {site.registrationNumber ? <><br />CAC registration number: {site.registrationNumber}</> : null}
       {site.address ? <><br />{site.address}</> : null}
-      {site.phone ? <><br />{site.phone}</> : null}
+      {site.phone ? <><br /><a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a></> : null}
       <br />
       <Email />
     </address>

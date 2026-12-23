@@ -21,7 +21,7 @@ export function Footer() {
           ))}
         </div>
         <p className="footer-note">
-          © 2026 {site.company}{site.registrationNumber ? ` (${site.registrationNumber})` : ""} · BornMate is for people aged 18 and over
+          © 2026 {site.company}{site.registrationNumber ? ` · CAC No. ${site.registrationNumber}` : ""} · BornMate is for people aged 18 and over
         </p>
       </div>
     </footer>

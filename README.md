@@ -13,7 +13,6 @@ npm run lint
 
 Edit `lib/site.ts`:
 
-- `registrationNumber`, `address`, `phone`: from the CAC certificate. They appear on the about, contact and legal pages once filled in.
 - `appStoreUrl`, `playStoreUrl`: the store buttons say "Coming soon" until these are set.
 - `businessUrl`: "Start selling" goes to the contact page until this is set.
 

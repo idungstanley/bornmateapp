@@ -9,10 +9,10 @@ export const site = {
   company: "Birthly Technologies Limited",
   supportEmail: "support@bornmateapp.com",
 
-  /** From the CAC certificate. Shown on the contact, about and legal pages once filled in. */
-  registrationNumber: "",
-  address: "",
-  phone: "",
+  /** From the CAC certificate. Shown on the contact, about and legal pages. */
+  registrationNumber: "9806575",
+  address: "No 2 Okaka Street, beside Meniscus Clinic, Yenagoa, Bayelsa State, Nigeria",
+  phone: "+234 706 357 4148",
 
   /** Set these when the apps are live. While empty, the store buttons read "Coming soon". */
   appStoreUrl: "",
